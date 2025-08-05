@@ -37,7 +37,7 @@ export default function App() {
 </View>
 
 
-<Image source={{ uriImage: 'https://picsum.photos/200' }} style={styles.onlineImage} />
+<Image source={{ uri: 'https://picsum.photos/200' }} style={styles.onlineImage} />
 
 
 <Text style={styles.extra}>More Info</Text>
